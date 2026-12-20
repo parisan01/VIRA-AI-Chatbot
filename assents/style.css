@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Vazirmatn', sans-serif;
+    direction: rtl;
+}
+
+.stApp {
+    background: #F5F8FF;
+    color: #172B4D;
+}
+
+section[data-testid="stSidebar"] {
+    background: #EAF1FF;
+    border-left: 1px solid #D5E2FA;
+}
+
+h1, h2, h3 {
+    color: #183B78;
+}
+
+.stButton button {
+    background: #2878F5;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 9px 18px;
+    transition: 0.2s;
+}
+
+.stButton button:hover {
+    background: #155BC4;
+    color: white;
+}
+
+[data-testid="stChatMessage"] {
+    border-radius: 15px;
+    padding: 12px;
+}
+
+[data-testid="stChatInput"] {
+    border-radius: 16px;
+}
+
+.vira-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2167D5;
+    text-align: center;
+}
+
+.vira-subtitle {
+    color: #71809B;
+    text-align: center;
+    font-size: 15px;
+}
